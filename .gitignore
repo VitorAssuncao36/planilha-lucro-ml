@@ -1,0 +1,5 @@
+*.xlsx
+*.tmp
+*.log
+backups/
+__pycache__/
